@@ -370,7 +370,7 @@ def header():
   </g>
   <g text-anchor="middle">
     <text class="fade t1" x="600" y="140" font-family="{MONO}" font-size="15" letter-spacing="5" fill="{MUTED}">◉  MISSION CONTROL  ·  PROFILE  ·  EARTH / BRAZIL</text>
-    <g filter="url(#glow)"><text class="fade t2" x="600" y="222" font-family="{SANS}" font-size="70" font-weight="800" letter-spacing="5" fill="url(#nameGrad)">AUGUSTO VICELI</text></g>
+    <g filter="url(#glow)"><text class="fade t2" x="600" y="222" font-family="{SANS}" font-size="70" font-weight="800" letter-spacing="2" fill="url(#nameGrad)">Augusto Viceli</text></g>
     <path class="line" d="M340 252 H860" stroke="url(#brand)" stroke-width="2" stroke-linecap="round"/>
     <text class="fade t3" x="600" y="294" font-family="{SANS}" font-size="20" fill="{SOFT}" letter-spacing="1.2">Software Engineering Student  <tspan fill="{MAGENTA}">✦</tspan>  Automation Enthusiast  <tspan fill="{MAGENTA}">✦</tspan>  Arch Linux User</text>
   </g>
@@ -428,7 +428,7 @@ def terminal():
         ("cursor", ""),
     ]
     H = top + LH * len(lines) + 20
-    prompt = [("augusto", MAGENTA), ("@", MUTED), ("arch", LIGHTBLUE), (" ~ ", SOFT), ("❯ ", PINK)]
+    prompt = [("augvic", MAGENTA), ("@", MUTED), ("arch", LIGHTBLUE), (" ~ ", SOFT), ("❯ ", PINK)]
     plen = sum(len(t) for t, _ in prompt)
     x0 = M + 32
     t = 0.6
@@ -469,7 +469,7 @@ def terminal():
     <rect x="{M}" y="1" width="{W-2*M}" height="48" fill="#FFFFFF" fill-opacity=".03"/>
     <line x1="{M}" y1="49" x2="{W-M}" y2="49" stroke="#FFFFFF" stroke-opacity=".08"/>
     <circle cx="{M+28}" cy="25" r="6.5" fill="{PINK}"/><circle cx="{M+50}" cy="25" r="6.5" fill="{MAGENTA}"/><circle cx="{M+72}" cy="25" r="6.5" fill="{BLUE}"/>
-    <text x="600" y="30" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{MUTED}" letter-spacing="2">augusto@arch — ~/about — bash — 120×{len(lines)}</text>
+    <text x="600" y="30" text-anchor="middle" font-family="{MONO}" font-size="14" fill="{MUTED}" letter-spacing="2">augvic@arch — ~/about — bash — 120×{len(lines)}</text>
   </g>
   <g font-family="{MONO}" font-size="17">{''.join(rows)}</g>
 """
